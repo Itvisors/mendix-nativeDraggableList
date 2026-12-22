@@ -6,9 +6,9 @@ package nanoflowcommonsitvisors.proxies;
 
 public enum ShowPageOpenType
 {
-	content("ffe74067-41a0-49fc-82e9-ed5178ec0198"),
-	popup("3146f751-d1c6-4e92-b875-2a8a8ad244f2"),
-	modal("5bc20d08-0267-499e-9212-aca7c98b7771");
+	content("13e8fca9-c5b8-476c-8914-c00a14ffdfe4"),
+	popup("31c4a256-318d-4b23-b9f7-41dccad057c2"),
+	modal("d654fcd6-fd50-4b2d-b178-085d0c797736");
 
 	private final java.lang.String i18nCaptionKey;
 	

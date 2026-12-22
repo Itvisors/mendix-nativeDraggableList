@@ -6,12 +6,12 @@ package nanoflowcommonsitvisors.proxies;
 
 public enum GetOfflineOperator
 {
-	equals("e3704fa6-cc22-47ca-9476-e13956602090"),
-	lessThan("2e3375cc-7eb7-491d-86cf-e5d33ef25825"),
-	lessThanOrEquals("81b4d7a4-dc0e-4e03-b3ce-7d3fceeb0ad3"),
-	greaterThan("23796b5b-c618-49a7-98f1-e1a9b22f9c85"),
-	greaterThanOrEquals("f68395ba-6918-4759-963a-f1239d13b576"),
-	contains("561d2115-f578-49dc-8ffd-0b0e14b42953");
+	equals("98c9c973-5ced-44e5-8357-96684bda5ac1"),
+	lessThan("7976b97d-746d-4b54-a642-d829ede9635c"),
+	lessThanOrEquals("27e42792-490e-4be8-b52e-b2a8f409d753"),
+	greaterThan("81b8057c-9828-497a-aead-1a2e5e2d877c"),
+	greaterThanOrEquals("3dfa5899-f13f-4198-a3b7-ae2f1f8736af"),
+	contains("9d7164c6-2ae9-41e0-b7d9-f2281179cb97");
 
 	private final java.lang.String i18nCaptionKey;
 	

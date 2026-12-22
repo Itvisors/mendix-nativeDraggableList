@@ -36,6 +36,18 @@
       "name": "Image",
       "version": "1.6.0",
       "appStoreVersionGuid": "dc44021c-8fe3-4e92-90dd-cb588bb92e04"
+    },
+    {
+      "sha-256": "f75f751a91fd846e701d8eb0d9138aff78a7b1a4b3b9597336c47c5469352ce3",
+      "name": "Combo box",
+      "version": "2.11.1",
+      "appStoreVersionGuid": "6fd30732-5321-4b8c-b862-f05996d1a86b"
+    },
+    {
+      "sha-256": "aa28ca703f63b0da58abae3cc33337c0e16bbd336d65f782d03000521320b63c",
+      "name": "Image",
+      "version": "1.6.2",
+      "appStoreVersionGuid": "e78f3b63-f200-4726-acac-98e1383dac81"
     }
   ]
 }

@@ -6,10 +6,10 @@ package nanoflowcommons.proxies;
 
 public enum GeocodingProvider
 {
-	Google("c5e08625-a238-4f5c-8df2-dedd60429ac8"),
-	Geocodio("dd4e7296-8192-4219-9813-7439b125dc79"),
-	LocationIQ("3caeafba-3eaf-436e-811f-d1c131e0973d"),
-	MapQuest("5a488fc4-8ab0-4143-9928-34ef33fba0c4");
+	Google("62b843aa-305f-4977-8cbb-53657b05e0fe"),
+	Geocodio("4fc44f40-b88c-4efa-a803-8272b770cc92"),
+	LocationIQ("f293f978-128a-45a2-8183-75f08bbff785"),
+	MapQuest("611c7e43-64a6-4a4e-8518-a32eb9426284");
 
 	private final java.lang.String i18nCaptionKey;
 	

@@ -6,9 +6,9 @@ package nativemobileresources.proxies;
 
 public enum StatusBarStyle
 {
-	DefaultStyle("00bb342c-27e6-4f07-80f4-33bca8eef86f"),
-	LightContentStyle("074f7c6c-2caf-4873-8c26-8cd5f57b289c"),
-	DarkContentStyle("032a300f-0059-474c-aa0f-8503bd794368");
+	DefaultStyle("2094fc34-91f6-4f0b-9e40-d958b0456a8b"),
+	LightContentStyle("1f6a01b7-fb0e-47d9-87d3-8dceb6e680c8"),
+	DarkContentStyle("03637268-cdcb-4ad1-96a2-d1b1f26085bd");
 
 	private final java.lang.String i18nCaptionKey;
 	

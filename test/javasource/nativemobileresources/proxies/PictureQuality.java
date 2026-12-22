@@ -6,11 +6,11 @@ package nativemobileresources.proxies;
 
 public enum PictureQuality
 {
-	original("8513eb16-fa48-44ef-b5e3-3c607569b6dc"),
-	low("3d53c836-1d9c-495f-9504-2cabb9c69b41"),
-	medium("7e0abe3b-d8b9-4f2e-b7ea-ce04b2ffaf66"),
-	high("eee7067f-6ad1-42ee-8288-4ed03a908955"),
-	custom("697bb600-af5b-4629-bc12-0483d553431d");
+	original("be6b464c-0bc9-493d-b4dd-01d27a3e1f8f"),
+	low("2738269e-8215-4013-bf7e-86f082e1996a"),
+	medium("733cd55f-1ebe-43d2-ab2a-e64d76475e01"),
+	high("fe41db77-36f4-407b-893c-466b1b4a55c9"),
+	custom("95dfe9dc-cb84-4ee6-b97f-164ef6653c16");
 
 	private final java.lang.String i18nCaptionKey;
 	

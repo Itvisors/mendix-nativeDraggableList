@@ -6,18 +6,18 @@ package datawidgets.proxies;
 
 public enum Filter_Operators
 {
-	contains("61af4981-1b40-4685-9beb-c987b9a3ac95"),
-	startsWith("8bfea1cf-f922-437d-8eff-ddfb4a6bb39b"),
-	endsWith("d6ceb1bd-21f4-4938-9252-f8ef2c7dbdbe"),
-	between("d7a4bfdd-9c33-4390-b724-95c8dd22e4e7"),
-	greater("eb1f7682-3c61-4aa0-98bc-5d49f8629f2e"),
-	greaterEqual("7f0fe8b2-81c5-45aa-b6b2-ef058480bf16"),
-	equal("2b1a4075-78c9-4a26-bbc5-8c578b095521"),
-	notEqual("9e8c867d-01d3-4a44-8474-839359f73535"),
-	smaller("c8127988-9901-4a44-909c-b2241471b470"),
-	smallerEqual("1b4a70fa-2c34-45b3-b40b-838803805d7c"),
-	empty("fceaa15f-748f-4073-8bf4-3cff6b3932a4"),
-	notEmpty("6eb1bca4-76c1-4457-8bb7-20e0a094d0c2");
+	contains("fb051480-e174-4cff-bd5d-43c6e602d094"),
+	startsWith("bfc3e82e-9122-4385-9d9d-cbcd344bae70"),
+	endsWith("6849da09-9e02-4763-a3a5-21e8eef529d6"),
+	between("e62058f4-adfd-454a-b712-13874d8954c4"),
+	greater("efcbfdc2-ad50-4546-90e0-53b70a2b77fb"),
+	greaterEqual("78ca80ff-bee6-4440-8ad1-eaaf32bcd54b"),
+	equal("26137507-fb6b-4943-85ea-50f571235b6d"),
+	notEqual("549c0942-b672-4de0-ab89-285845633164"),
+	smaller("52a0fe5a-eabb-4f02-954b-d65811799eed"),
+	smallerEqual("3b3c5b4a-7d94-4fa0-a05d-03bc8c9d87e7"),
+	empty("2b781ea8-67f0-4cd9-9946-e22bba995355"),
+	notEmpty("a31663a6-b28c-47e2-ab5f-ef68e02260b0");
 
 	private final java.lang.String i18nCaptionKey;
 	

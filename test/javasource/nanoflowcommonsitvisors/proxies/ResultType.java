@@ -6,9 +6,9 @@ package nanoflowcommonsitvisors.proxies;
 
 public enum ResultType
 {
-	First("7dca8379-6ba5-4208-8ecf-add7199961bc"),
-	List("4b4b12fc-1edd-4602-b6eb-745af9ef1d73"),
-	Count("49700988-cfb9-464c-b67d-6e29da62e233");
+	First("13f6b896-37a2-421a-beb8-9e287addf859"),
+	List("7cea4c8e-d311-4347-9e18-9c7633787019"),
+	Count("78883028-4f98-4e41-82cc-3d8f367b6472");
 
 	private final java.lang.String i18nCaptionKey;
 	
